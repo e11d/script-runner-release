@@ -2,17 +2,15 @@
 
 # Script Runner
 
-Script Runner is a Chrome Extension that allows you to instantly fetch, manage, and execute JavaScript code stored in GitHub Gists directly on any active browser tab. 
+Script Runner is a Chrome Extension that allows you to execute JavaScript code from GitHub Gists directly in your browser tabs.
 
 ## ✨ Features
 
-- **GitHub OAuth Integration**: Securely log in to fetch both your Public and Secret Gists.
+- **GitHub OAuth Integration**: Securely log in to fetch both your Public and Secret Gists.  
+*(⚠️ Note: GitHub login is disabled in this beta release.)*
 - **URL Importing**: Import scripts directly from any public Gist URL or fetch all scripts from a specific GitHub user without logging in.
-- **Top-Level Await Support**: Scripts injected into the page are executed as Modern ES Modules (`type="module"`), allowing seamless `await` usage.
 - **Elegant UI Organization**: Automatically separates your "Personal Scripts" from "Imported" scripts.
 - **Star & Hide**: Pin frequently used scripts to the top of the UI with Stars, and hide unused ones to keep your list clean.
-- **Safeguarded Editing**: Toggle "Edit Mode" to safely manage, star, hide, or delete scripts without accidental clicks.
-- **Developer Friendly**: Injected scripts include a `//# sourceURL` magic comment, allowing you to easily find and debug your code using Chrome DevTools (Sources tab).
 
 ## 📥 Installation (Beta)
 
