@@ -49,4 +49,25 @@ console.log("hello");
 *Note: Format 2 may trigger syntax warnings in the GitHub web UI, but Script Runner safely parses and strips both formats before execution.*
 
 ---
+
+## ⚡ Progress Tracking (Optional)
+
+For long-running scripts, you can display a progress status bar at the bottom of the extension UI.
+
+To use this feature, call `window.gistrun?.updateProgress(current, total)` inside your script. Since this API is injected by Script Runner at runtime and does not exist in standard browser environments, make sure to use optional chaining (`?.`) to prevent reference errors.
+
+**Example**:
+```javascript
+const total = 50;
+for (let i = 1; i <= total; i++) {
+  // Perform some work...
+  await new Promise(resolve => setTimeout(resolve, 100));
+
+  // Update progress (e.g., 3 / 50)
+  window.gistrun?.updateProgress(i, total);
+}
+```
+*Note: Scripts that do not call this API will still execute normally without showing the progress bar.*
+
+---
 **Disclaimer**: Executing arbitrary JavaScript from the internet can be dangerous. Only import and run scripts from sources you trust.
